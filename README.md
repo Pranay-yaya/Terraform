@@ -44,10 +44,6 @@ terraform apply
 ```
 Type `yes` when prompted.
 
-### Step 4 — Destroy (cleanup)
-```bash
-terraform destroy
-```
 
 ## Outputs
 After apply, Terraform will show:
